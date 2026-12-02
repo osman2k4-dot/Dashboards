@@ -18,15 +18,15 @@ Last updated: 26 Nov 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting
 | Thu 26 Nov | post-24 two plans | https://www.linkedin.com/feed/update/urn:li:share:7531635613066792960/ |
 | Fri 27 Nov | post-25 AI and the planner | https://www.linkedin.com/feed/update/urn:li:share:7531975506020200448/ |
 | Tue 1 Dec | post-29 still late | https://www.linkedin.com/feed/update/urn:li:share:7533447672867811330/ |
+| Wed 2 Dec | post-27 National Day | https://www.linkedin.com/feed/update/urn:li:share:7533787310652362752/ |
 
 ## Scheduled
 
 | Date and time (UAE) | Post file | Scheduled task |
 |---|---|---|
-| Wed 2 Dec, 11:00 | post-27 National Day | trig_01Wyg3dZ3QhxorBKmqcgTvWB |
 | Fri 4 Dec, 11:00 | post-26 recovery schedule | trig_019KQ8M6Cosvz7HLtYG8YMBw |
 
-The user approved these on 30 Nov, with post-29 (posted Tue 1 Dec).
+The user approved this on 30 Nov, with post-29 (posted Tue 1 Dec) and post-27 (posted Wed 2 Dec).
 
 ## December plan
 
@@ -35,7 +35,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Date (UAE time) | Post | File | Status |
 |---|---|---|---|
 | Tue 1 Dec, 12:30 | More planners, more specifications, still late | post-29 | posted |
-| Wed 2 Dec, 11:00 | UAE National Day | post-27 | approved, scheduled (text only) |
+| Wed 2 Dec, 11:00 | UAE National Day | post-27 | posted (text only) |
 | Fri 4 Dec, 11:00 | Recovery schedule: who pays for it? | post-26 | approved, scheduled |
 | Mon 7 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | ready |
 | Wed 9 Dec, 12:30 | Poll: how much of your month goes on reporting? | post-31 (.txt) | text; the workflow cannot post polls yet |
