@@ -24,8 +24,8 @@ Last updated: 26 Nov 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting
 
 | Date and time (UAE) | Post file | Scheduled task |
 |---|---|---|
-| Thu 3 Dec, 12:30 | post-30 How Big Things Get Done | trig_01SLfMNXTWZN7pTUgbUF1XRX |
 | Fri 4 Dec, 11:00 | post-26 recovery schedule | trig_019KQ8M6Cosvz7HLtYG8YMBw |
+| Mon 7 Dec, 12:30 | post-30 How Big Things Get Done | trig_01SLfMNXTWZN7pTUgbUF1XRX |
 
 The user approved this on 30 Nov, with post-29 (posted Tue 1 Dec) and post-27 (posted Wed 2 Dec).
 
@@ -38,7 +38,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Tue 1 Dec, 12:30 | More planners, more specifications, still late | post-29 | posted |
 | Wed 2 Dec, 11:00 | UAE National Day | post-27 | posted (text only) |
 | Fri 4 Dec, 11:00 | Recovery schedule: who pays for it? | post-26 | approved, scheduled |
-| Thu 3 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | approved, scheduled (the user asked on 3 Dec to post it that day; moved from Mon 7 Dec, which is now open) |
+| Mon 7 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | approved, scheduled |
 | Wed 9 Dec, 12:30 | Poll: how much of your month goes on reporting? | post-31 (.txt) | text; the workflow cannot post polls yet |
 | Fri 11 Dec, 11:00 | The meeting should change next week | post-28 | ready |
 | Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
@@ -52,7 +52,7 @@ No posts on 25 December or 1 January.
 
 ## Open points
 
-- The user has approved only the first three December posts (29, 27, 26). The posts from 7 Dec onward still wait for approval. The lines written as the user's own practice (posts 28, 32, 35, 37) need their check.
+- The user has approved posts 29, 27, 26 and 30. On 3 Dec they first asked to post 30 that day, then said not to and to follow the planned schedule, so it stays on Mon 7 Dec. Keep to the planned dates unless the user moves one. The posts from 9 Dec onward still wait for approval. The lines written as the user's own practice (posts 28, 32, 35, 37) need their check.
 - Figures in posts 26 and 29 came from search summaries; the original reports could not be opened from the session. Two publication years in post 26 (Bowen 2013, Lingard 2010) were given from memory.
 - The LinkedIn access token expires around 9 January 2027. Remind the user in the first week of January.
 - No analytics have been seen. Ask for screenshots before deciding whether to make more videos or more cards.
