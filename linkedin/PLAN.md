@@ -1,0 +1,63 @@
+# LinkedIn plan and status
+
+Last updated: 3 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
+
+## Posted
+
+| Date | Post file | Link |
+|---|---|---|
+| 10 to 11 Nov | post-03 piping 4D, post-05 P6 baseline with AI | see the workflow run logs |
+| Mon 16 Nov | post-14 AI system overview | see the workflow run log |
+| Tue 17 Nov | post-15 baseline engine | see the workflow run log |
+| Wed 18 Nov | post-16 loading and curves | https://www.linkedin.com/feed/update/urn:li:share:7528676133001883648/ |
+| Thu 19 Nov | post-17 audit and float | https://www.linkedin.com/feed/update/urn:li:ugcPost:7529038581454233600/ |
+| Fri 20 Nov | post-18 records, mail, contracts | https://www.linkedin.com/feed/update/urn:li:share:7529400970385096704/ |
+| Mon 23 Nov | post-21 "92 % complete" | https://www.linkedin.com/feed/update/urn:li:share:7530548562540007424/ |
+| Tue 24 Nov | post-22 4D video, area vs system | https://www.linkedin.com/feed/update/urn:li:ugcPost:7530910882118258688/ |
+| Wed 25 Nov | post-23 who owns the float | https://www.linkedin.com/feed/update/urn:li:share:7531273336409083904/ |
+| Thu 26 Nov | post-24 two plans | https://www.linkedin.com/feed/update/urn:li:share:7531635613066792960/ |
+| Fri 27 Nov | post-25 AI and the planner | https://www.linkedin.com/feed/update/urn:li:share:7531975506020200448/ |
+| Tue 1 Dec | post-29 still late | https://www.linkedin.com/feed/update/urn:li:share:7533447672867811330/ |
+| Wed 2 Dec | post-27 National Day | https://www.linkedin.com/feed/update/urn:li:share:7533787310652362752/ |
+
+## Scheduled
+
+| Date and time (UAE) | Post file | Scheduled task |
+|---|---|---|
+| Fri 4 Dec, 11:00 | post-26 recovery schedule | trig_019KQ8M6Cosvz7HLtYG8YMBw |
+| Mon 7 Dec, 12:30 | post-30 How Big Things Get Done | trig_01SLfMNXTWZN7pTUgbUF1XRX |
+| Wed 9 Dec, 12:30 | post-38 crane productivity (video) | trig_016Ysk8Ni88f9Y97DMtZ37tm |
+
+The user approved posts 26 and 30 on 30 Nov, with post-29 (posted Tue 1 Dec) and post-27 (posted Wed 2 Dec). They approved post-38 on 3 Dec, after the humanize pass, and asked for the public demo page to be updated so it matches the video.
+
+## December plan
+
+Status key: **ready** = text and card done, waiting for approval; **text** = text drafted, card or video still to make; **later** = cannot be written yet. Nothing below is scheduled until the user approves it.
+
+| Date (UAE time) | Post | File | Status |
+|---|---|---|---|
+| Tue 1 Dec, 12:30 | More planners, more specifications, still late | post-29 | posted |
+| Wed 2 Dec, 11:00 | UAE National Day | post-27 | posted (text only) |
+| Fri 4 Dec, 11:00 | Recovery schedule: who pays for it? | post-26 | approved, scheduled |
+| Mon 7 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | approved, scheduled |
+| Wed 9 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | approved, scheduled. It replaced the poll: the user asked on 3 Dec for a portfolio piece that leaders and peers can use in their own work |
+| Fri 11 Dec, 11:00 | The meeting should change next week | post-28 | ready, waiting for approval (humanize pass done) |
+| Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
+| Wed 16 Dec, 12:30 | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make |
+| Fri 18 Dec, 11:00 | Open slot (the poll and its results post were dropped) | | to plan; another portfolio piece would fit |
+| Mon 21 Dec, 12:30 | Forecast with the rate you achieved | post-35 | text |
+| Wed 23 Dec, 12:30 | Advice to a planner starting in 2027 | post-36 | text |
+| Tue 29 Dec, 12:30 | 2026: what I built and what I learned | post-37 | text |
+
+No posts on 25 December or 1 January.
+
+## Open points
+
+- On 3 Dec the user asked for a humanizer on the posts. Every post text now goes through the humanize pass in the skill before it is shown (`references/humanizer.md`, `scripts/ai_tells.py`). They also asked to see the posts one by one for approval up to Fri 11 Dec; post-26 was shown, post-30 and post-28 are still to show.
+
+- The user has approved posts 29, 27, 26 and 30. On 3 Dec they first asked to post 30 that day, then said not to and to follow the planned schedule, so it stays on Mon 7 Dec. Keep to the planned dates unless the user moves one. Post-38 (9 Dec) was approved on 3 Dec. The posts from 11 Dec onward still wait for approval. The lines written as the user's own practice (posts 28, 32, 35, 37) need their check.
+- Figures in posts 26 and 29 came from search summaries; the original reports could not be opened from the session. Two publication years in post 26 (Bowen 2013, Lingard 2010) were given from memory.
+- The LinkedIn access token expires around 9 January 2027. Remind the user in the first week of January.
+- No analytics have been seen. Ask for screenshots before deciding whether to make more videos or more cards.
+- Older drafts never posted: post-04, 06, 07, 08, 09, 10, 11, 12, 13 and the post-19 note. The user found the early style too generic; reuse the ideas, not the text.
+- Three cards published in the week of 23 Nov say "18 years in EPC" in the footer. They cannot be changed; all later cards say "18 years in construction".
