@@ -44,7 +44,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Fri 11 Dec, 11:00 | The meeting should change next week | post-28 | ready, waiting for approval (humanize pass done) |
 | Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
 | Wed 16 Dec, 12:30 | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make |
-| Fri 18 Dec, 11:00 | Open slot (the poll and its results post were dropped) | | to plan; another portfolio piece would fit |
+| Fri 18 Dec, 11:00 (proposed) | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | ready, waiting for approval. The user asked for this post on 3 Dec. They must check the figures against their copy of the book first (see open points) |
 | Mon 21 Dec, 12:30 | Forecast with the rate you achieved | post-35 | text |
 | Wed 23 Dec, 12:30 | Advice to a planner starting in 2027 | post-36 | text |
 | Tue 29 Dec, 12:30 | 2026: what I built and what I learned | post-37 | text |
@@ -52,6 +52,8 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 No posts on 25 December or 1 January.
 
 ## Open points
+
+- Post-39 figures: nuclear power, hydroelectric dams, buildings (62 %, 39 % in the tail), rail, airports, tunnels, wind and solar were confirmed on 3 Dec against secondary copies of the table found by search. Oil and gas (34 %, 19 % in the tail, 121 % mean in the tail), bridges 26 %, roads 16 %, pipelines 14 % and the buildings tail mean (206 %) came from recollection of the book and could not be confirmed online. Ask the user for a photo of the appendix page, correct the post and card if needed, and only then schedule. The appendix covers cost overrun only, not schedule.
 
 - On 3 Dec the user asked for a humanizer on the posts. Every post text now goes through the humanize pass in the skill before it is shown (`references/humanizer.md`, `scripts/ai_tells.py`). They also asked to see the posts one by one for approval up to Fri 11 Dec; post-26 was shown, post-30 and post-28 are still to show.
 
