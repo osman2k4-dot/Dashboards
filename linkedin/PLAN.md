@@ -24,6 +24,7 @@ Last updated: 26 Nov 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting
 
 | Date and time (UAE) | Post file | Scheduled task |
 |---|---|---|
+| Thu 3 Dec, 12:30 | post-30 How Big Things Get Done | trig_01SLfMNXTWZN7pTUgbUF1XRX |
 | Fri 4 Dec, 11:00 | post-26 recovery schedule | trig_019KQ8M6Cosvz7HLtYG8YMBw |
 
 The user approved this on 30 Nov, with post-29 (posted Tue 1 Dec) and post-27 (posted Wed 2 Dec).
@@ -37,7 +38,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Tue 1 Dec, 12:30 | More planners, more specifications, still late | post-29 | posted |
 | Wed 2 Dec, 11:00 | UAE National Day | post-27 | posted (text only) |
 | Fri 4 Dec, 11:00 | Recovery schedule: who pays for it? | post-26 | approved, scheduled |
-| Mon 7 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | ready |
+| Thu 3 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | approved, scheduled (the user asked on 3 Dec to post it that day; moved from Mon 7 Dec, which is now open) |
 | Wed 9 Dec, 12:30 | Poll: how much of your month goes on reporting? | post-31 (.txt) | text; the workflow cannot post polls yet |
 | Fri 11 Dec, 11:00 | The meeting should change next week | post-28 | ready |
 | Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
