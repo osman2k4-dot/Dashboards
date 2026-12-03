@@ -44,7 +44,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Fri 11 Dec, 11:00 | The meeting should change next week | post-28 | ready, waiting for approval (humanize pass done) |
 | Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
 | Wed 16 Dec, 12:30 | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make |
-| Fri 18 Dec, 11:00 (proposed) | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | ready, waiting for approval. The user asked for this post on 3 Dec. Uses only figures confirmed by search; more rows can be added from a photo of the page (see open points) |
+| Fri 18 Dec, 11:00 (proposed) | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | ready, waiting for approval. The user asked for this post on 3 Dec. Figures checked against the user's Kindle screenshots on 3 Dec |
 | Mon 21 Dec, 12:30 | Forecast with the rate you achieved | post-35 | text |
 | Wed 23 Dec, 12:30 | Advice to a planner starting in 2027 | post-36 | text |
 | Tue 29 Dec, 12:30 | 2026: what I built and what I learned | post-37 | text |
@@ -53,7 +53,7 @@ No posts on 25 December or 1 January.
 
 ## Open points
 
-- Post-39 figures: the user asked on 3 Dec to check the table again. Every figure now in the post and on the card was confirmed against secondary copies of the table found by search (the book and the pages themselves could not be opened): nuclear power 120/55/204, hydroelectric dams 75/37/186, buildings 62/39/206, rail 39/28/116, airports 39/43/88, tunnels 37/28/103, oil and gas 34 (mean only), wind 13, energy transmission 8, solar 1. Left out until the user confirms them from their copy: bridges 26, roads 16, pipelines 14 and the oil and gas tail figures (19 %, 121 %). The appendix has three columns, all about cost: mean overrun, share of projects over by 50 % or more, mean overrun of those. No schedule figures.
+- Post-39 figures: on 3 Dec the user sent screenshots of Appendix A from their Kindle edition (page 191 of 286). Every figure in the post and on the card was checked against them and matches. The appendix has three columns, all about cost: (A) mean overrun, (B) share of projects over by 50 % or more, (C) mean overrun of those; overrun is in real terms. The footnote behind the asterisk was not in the screenshots: the post's lines about inflation and the final approved budget rest on secondary summaries of that footnote, so ask the user to confirm it. Do not derive figures from the columns (for buildings, B times C is larger than A). The screenshots are the user's copy of a book and stay out of the repository.
 
 - On 3 Dec the user asked for a humanizer on the posts. Every post text now goes through the humanize pass in the skill before it is shown (`references/humanizer.md`, `scripts/ai_tells.py`). They also asked to see the posts one by one for approval up to Fri 11 Dec; post-26 was shown, post-30 and post-28 are still to show.
 
