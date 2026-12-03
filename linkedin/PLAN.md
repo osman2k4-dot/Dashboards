@@ -44,7 +44,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Fri 11 Dec, 11:00 | The meeting should change next week | post-28 | ready, waiting for approval (humanize pass done) |
 | Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
 | Wed 16 Dec, 12:30 | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make |
-| Fri 18 Dec, 11:00 (proposed) | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | ready, waiting for approval. The user asked for this post on 3 Dec. Figures checked against the user's Kindle screenshots on 3 Dec |
+| Fri 18 Dec, 11:00 (proposed) | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | ready, waiting for "approved". Figures checked against the user's Kindle screenshots on 3 Dec. The user called the text "good one" and asked for the humanize pass, which reworded three lines; "the row closest to my own work" (oil and gas) is a first-person line they must confirm |
 | Mon 21 Dec, 12:30 | Forecast with the rate you achieved | post-35 | text |
 | Wed 23 Dec, 12:30 | Advice to a planner starting in 2027 | post-36 | text |
 | Tue 29 Dec, 12:30 | 2026: what I built and what I learned | post-37 | text |
