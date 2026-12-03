@@ -14,10 +14,11 @@ The user is a Project Controls Manager in Abu Dhabi who wants recruiters and ind
 1. **Plan** - propose the week or month as a table: date, post, type, status.
 2. **Research** - find figures from reliable sources when a post needs them (rules below).
 3. **Write** - one post file per post, in the user's voice.
-4. **Illustrate** - a light-theme card, or a video when the subject is the 4D model.
-5. **Show** - put the full text in the chat and send the card image. The user approves by reading, so never ask them to open a file to see the words.
-6. **Schedule** - only after the user says "approved" (or names the posts they approve).
-7. **Publish and report** - when the scheduled time fires, trigger the workflow once and send the user the link.
+4. **Humanize** - run the humanize pass on the text so it does not read as machine-written (section below).
+5. **Illustrate** - a light-theme card, or a video when the subject is a dashboard or the 4D model.
+6. **Show** - put the full text in the chat and send the card image. The user approves by reading, so never ask them to open a file to see the words.
+7. **Schedule** - only after the user says "approved" (or names the posts they approve).
+8. **Publish and report** - when the scheduled time fires, trigger the workflow once and send the user the link.
 
 Publishing is public and cannot be undone, and an image cannot be replaced once a post is live. That is why nothing is scheduled without the user's approval, and why a draft that speaks about their own practice is flagged for them to check first.
 
@@ -30,6 +31,16 @@ Publishing is public and cannot be undone, and an image cannot be replaced once 
 - Show technical depth and the value the user adds, not only that they use AI. Early drafts were rejected as "very generic" and "only focusing on AI skills".
 - Five hashtags at the end. Up to 3,000 characters; most posts sit between 800 and 2,300.
 - Bullets use `•`. Quotes of a phrase use curly quotes. No project, client or employer names.
+
+## The humanize pass
+
+The user asked for a humanizer on the posts straight after reading a draft: a post that sounds machine-written gets scrolled past, and it costs them credibility with the recruiters and peers the posts are for. So every post text goes through the pass before the user sees it, and card and video captions get the same read.
+
+```bash
+python3 .claude/skills/linkedin-posts/scripts/ai_tells.py linkedin/post-NN-name.json
+```
+
+The script flags lines to reread (fake contrasts, staged reveals, stacked fragments, inflated words, dashes). Rewrite those lines in plain speech and leave the rest. If a humanizer skill is installed in the session, run it first and then apply this pass, because only this one knows the user's voice. `references/humanizer.md` has the full pattern table, what makes a post sound like this user, and the limits: no invented experience, no changed figures, no longer text, and an approved post is not altered without a new approval.
 
 ## What must never appear in a post
 
