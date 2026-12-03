@@ -43,7 +43,7 @@ module.exports = kit => {
       body: css +
         `<div><div class="cap" style="text-transform:none;letter-spacing:0;font-size:24px;margin-bottom:16px">Average cost overrun by type of project (12 of the 25 types)</div>` +
         `<div class="ov">${rows}</div>` +
-        `<div class="src" style="margin-top:16px">Source: Flyvbjerg &amp; Gardner, How Big Things Get Done (2023), Appendix A. Overrun in real terms (inflation taken out).</div></div>` +
+        `<div class="src" style="margin-top:16px">Source: Flyvbjerg &amp; Gardner, How Big Things Get Done (2023), Appendix A. Database of 16,000+ projects in 136 countries. Overrun in real terms.</div></div>` +
         kit.box('The average hides the tail', 'About <b>1 in 5</b> oil and gas projects went over by 50 % or more. Those averaged <b>121 % over</b>.'),
       tag: '#ProjectControls',
     }),
