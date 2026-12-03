@@ -1,6 +1,6 @@
 # LinkedIn plan and status
 
-Last updated: 26 Nov 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
+Last updated: 3 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
 
 ## Posted
 
@@ -39,11 +39,11 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Wed 2 Dec, 11:00 | UAE National Day | post-27 | posted (text only) |
 | Fri 4 Dec, 11:00 | Recovery schedule: who pays for it? | post-26 | approved, scheduled |
 | Mon 7 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | approved, scheduled |
-| Wed 9 Dec, 12:30 | Poll: how much of your month goes on reporting? | post-31 (.txt) | text; the workflow cannot post polls yet |
+| Wed 9 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | ready, waiting for approval. The user asked on 3 Dec to drop the poll and show a portfolio piece that leaders and peers can use in their own work |
 | Fri 11 Dec, 11:00 | The meeting should change next week | post-28 | ready |
 | Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
 | Wed 16 Dec, 12:30 | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make |
-| Fri 18 Dec, 11:00 | Poll results | post-34 (.txt) | later, after the poll closes |
+| Fri 18 Dec, 11:00 | Open slot (the poll and its results post were dropped) | | to plan; another portfolio piece would fit |
 | Mon 21 Dec, 12:30 | Forecast with the rate you achieved | post-35 | text |
 | Wed 23 Dec, 12:30 | Advice to a planner starting in 2027 | post-36 | text |
 | Tue 29 Dec, 12:30 | 2026: what I built and what I learned | post-37 | text |
