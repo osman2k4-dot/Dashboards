@@ -45,7 +45,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Fri 11 Dec, 11:00 | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | approved, scheduled. On 4 Dec the user asked to change the 11 Dec post and chose to move this one here from 18 Dec. Its text says "on Monday" for the 7 Dec book post, so fix that line if either date moves |
 | Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
 | Wed 16 Dec, 12:30 | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make |
-| Fri 18 Dec, 11:00 | Open slot | | to plan; a dashboard from the portfolio that has not been shown yet would fit (scaffolding, steel structure, piping progress map, civil works, equipment weekly, E&I) |
+| Fri 18 Dec, 11:00 | Scaffolding: what went up and what came down (portfolio demo, video) | post-40 | ready, waiting for approval. The user asked for it on 4 Dec. Video `linkedin/assets/video/scaffolding-productivity.mp4` (44 s, Overview tab only), made with `linkedin/video-scripts/make_scaffolding_video.js` |
 | Mon 21 Dec, 12:30 | Forecast with the rate you achieved | post-35 | text |
 | Wed 23 Dec, 12:30 | Advice to a planner starting in 2027 | post-36 | text |
 | Tue 29 Dec, 12:30 | 2026: what I built and what I learned | post-37 | text |
@@ -53,6 +53,9 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 No posts on 25 December or 1 January.
 
 ## Open points
+
+- Post-40 (scaffolding, Fri 18 Dec): the figures come from the demo page's own data (20 days). Green field erected 8,125 m³ and dismantled 6,008 m³ with 817 scaffolder-days erecting and 605 dismantling; brown field erected 9,997 m³ and dismantled 3,386 m³ with 791 and 196. Erection divided by all scaffolder-days gives 5.7 and about 10 (10.1 on the split man-days, 10.0 on the daily headcount, so the post says "about 10"); erection divided by the erecting scaffolder-days gives 9.9 and 12.6. The split between erecting and dismantling is by volume share on mixed days, and the post says so. Lines the user should confirm: "the daily sheet usually gives a single number of scaffolders" and "that scaffold still has to be inspected".
+- The public page `demo-scaffolding.html` shows unit numbers on its other tabs (215 and 259 in green field; 214, 250, 251, 252, 253 and 277 N/S in brown field), activity text such as "dismantle at 259 PR", and pipe racks named after people. The video shows the Overview tab only. Asked the user on 4 Dec whether those numbers are fictional or should be masked before post-40 links to the page; masking needs a change on `main`, so it needs their go-ahead.
 
 - Post-28 (progress meeting) was dropped from 11 Dec at the user's request on 4 Dec. The file and its card stay in the repository as an unused draft; the user never confirmed its five first-person points.
 
