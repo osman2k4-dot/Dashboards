@@ -27,6 +27,7 @@ Last updated: 4 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting 
 |---|---|---|
 | Mon 7 Dec, 12:30 | post-30 How Big Things Get Done | trig_01SLfMNXTWZN7pTUgbUF1XRX |
 | Wed 9 Dec, 12:30 | post-38 crane productivity (video) | trig_016Ysk8Ni88f9Y97DMtZ37tm |
+| Fri 11 Dec, 11:00 | post-39 cost overrun table (How Big Things Get Done, Appendix A) | trig_01CHiZxAhSonDfvR2VF7vnfZ |
 
 The user approved posts 26 and 30 on 30 Nov, with post-29 (posted Tue 1 Dec) and post-27 (posted Wed 2 Dec). They approved post-38 on 3 Dec, after the humanize pass, and asked for the public demo page to be updated so it matches the video.
 
@@ -41,10 +42,10 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Fri 4 Dec, 11:00 | Recovery schedule: who pays for it? | post-26 | posted |
 | Mon 7 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | approved, scheduled |
 | Wed 9 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | approved, scheduled. It replaced the poll: the user asked on 3 Dec for a portfolio piece that leaders and peers can use in their own work |
-| Fri 11 Dec, 11:00 | The meeting should change next week | post-28 | ready, waiting for approval (humanize pass done) |
+| Fri 11 Dec, 11:00 | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | approved, scheduled. On 4 Dec the user asked to change the 11 Dec post and chose to move this one here from 18 Dec. Its text says "on Monday" for the 7 Dec book post, so fix that line if either date moves |
 | Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
 | Wed 16 Dec, 12:30 | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make |
-| Fri 18 Dec, 11:00 (proposed) | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | ready, waiting for "approved". Figures checked against the user's Kindle screenshots on 3 Dec. The user called the text "good one" and asked for the humanize pass, which reworded three lines; "the row closest to my own work" (oil and gas) is a first-person line they must confirm |
+| Fri 18 Dec, 11:00 | Open slot | | to plan; a dashboard from the portfolio that has not been shown yet would fit (scaffolding, steel structure, piping progress map, civil works, equipment weekly, E&I) |
 | Mon 21 Dec, 12:30 | Forecast with the rate you achieved | post-35 | text |
 | Wed 23 Dec, 12:30 | Advice to a planner starting in 2027 | post-36 | text |
 | Tue 29 Dec, 12:30 | 2026: what I built and what I learned | post-37 | text |
@@ -52,6 +53,8 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 No posts on 25 December or 1 January.
 
 ## Open points
+
+- Post-28 (progress meeting) was dropped from 11 Dec at the user's request on 4 Dec. The file and its card stay in the repository as an unused draft; the user never confirmed its five first-person points.
 
 - Post-39 figures: on 3 Dec the user sent screenshots of Appendix A from their Kindle edition (page 191 of 286). Every figure in the post and on the card was checked against them and matches. The appendix has three columns, all about cost: (A) mean overrun, (B) share of projects over by 50 % or more, (C) mean overrun of those; overrun is in real terms. The footnote behind the asterisk was not in the screenshots: the post's lines about inflation and the final approved budget rest on secondary summaries of that footnote, so ask the user to confirm it. Do not derive figures from the columns (for buildings, B times C is larger than A). The screenshots are the user's copy of a book and stay out of the repository. On 3 Dec the user asked for the book reference and a line on the data: the post now says the database began in the 1990s with 258 transport projects and held more than 16,000 projects from over 20 fields in 136 countries when the book came out in 2023 (from reviews quoting the book; no source gives the year range of the projects themselves).
 
