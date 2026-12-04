@@ -1,6 +1,6 @@
 # LinkedIn plan and status
 
-Last updated: 3 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
+Last updated: 4 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
 
 ## Posted
 
@@ -19,12 +19,12 @@ Last updated: 3 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting 
 | Fri 27 Nov | post-25 AI and the planner | https://www.linkedin.com/feed/update/urn:li:share:7531975506020200448/ |
 | Tue 1 Dec | post-29 still late | https://www.linkedin.com/feed/update/urn:li:share:7533447672867811330/ |
 | Wed 2 Dec | post-27 National Day | https://www.linkedin.com/feed/update/urn:li:share:7533787310652362752/ |
+| Fri 4 Dec | post-26 recovery schedule | https://www.linkedin.com/feed/update/urn:li:share:7534512240549593088/ |
 
 ## Scheduled
 
 | Date and time (UAE) | Post file | Scheduled task |
 |---|---|---|
-| Fri 4 Dec, 11:00 | post-26 recovery schedule | trig_019KQ8M6Cosvz7HLtYG8YMBw |
 | Mon 7 Dec, 12:30 | post-30 How Big Things Get Done | trig_01SLfMNXTWZN7pTUgbUF1XRX |
 | Wed 9 Dec, 12:30 | post-38 crane productivity (video) | trig_016Ysk8Ni88f9Y97DMtZ37tm |
 
@@ -38,7 +38,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 |---|---|---|---|
 | Tue 1 Dec, 12:30 | More planners, more specifications, still late | post-29 | posted |
 | Wed 2 Dec, 11:00 | UAE National Day | post-27 | posted (text only) |
-| Fri 4 Dec, 11:00 | Recovery schedule: who pays for it? | post-26 | approved, scheduled |
+| Fri 4 Dec, 11:00 | Recovery schedule: who pays for it? | post-26 | posted |
 | Mon 7 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | approved, scheduled |
 | Wed 9 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | approved, scheduled. It replaced the poll: the user asked on 3 Dec for a portfolio piece that leaders and peers can use in their own work |
 | Fri 11 Dec, 11:00 | The meeting should change next week | post-28 | ready, waiting for approval (humanize pass done) |
