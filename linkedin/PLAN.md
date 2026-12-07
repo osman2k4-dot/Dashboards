@@ -1,6 +1,6 @@
 # LinkedIn plan and status
 
-Last updated: 4 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
+Last updated: 7 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
 
 ## Posted
 
@@ -55,7 +55,7 @@ No posts on 25 December or 1 January.
 ## Open points
 
 - Post-40 (scaffolding, Fri 18 Dec): the figures come from the demo page's own data (20 days). Green field erected 8,125 m³ and dismantled 6,008 m³ with 817 scaffolder-days erecting and 605 dismantling; brown field erected 9,997 m³ and dismantled 3,386 m³ with 791 and 196. Erection divided by all scaffolder-days gives 5.7 and about 10 (10.1 on the split man-days, 10.0 on the daily headcount, so the post says "about 10"); erection divided by the erecting scaffolder-days gives 9.9 and 12.6. The split between erecting and dismantling is by volume share on mixed days, and the post says so. Lines the user should confirm: "the daily sheet usually gives a single number of scaffolders" and "that scaffold still has to be inspected".
-- The public page `demo-scaffolding.html` shows unit numbers on its other tabs (215 and 259 in green field; 214, 250, 251, 252, 253 and 277 N/S in brown field), activity text such as "dismantle at 259 PR", and pipe racks named after people. The video shows the Overview tab only. Asked the user on 4 Dec whether those numbers are fictional or should be masked before post-40 links to the page; masking needs a change on `main`, so it needs their go-ahead.
+- Unit numbers on the public demos: on 7 Dec the user asked for "Unit A and B" on `demo-scaffolding.html`. The page now shows Unit A and Unit B (green field) and Unit C to Unit H (brown field) in its data, labels, layout pictures and activity text; totals are unchanged and the video (Overview tab only) still matches. Five other demo pages still carry the old unit numbers (steel structure, E&I, civil works, piping progress map, 4D progress model): asked the user on 7 Dec whether to mask them the same way. Do not write the old numbers in this file or in commit messages.
 
 - Post-28 (progress meeting) was dropped from 11 Dec at the user's request on 4 Dec. The file and its card stay in the repository as an unused draft; the user never confirmed its five first-person points.
 
