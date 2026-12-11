@@ -2,6 +2,8 @@
 
 Last updated: 11 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
 
+Handover, 11 Dec 2026: the cloud session that ran this work was deleted by mistake that day. A new session took over on the same branch and starts from this file. Scheduled tasks fire into one session, so a task made by the old session cannot reach the new one; every post has to be scheduled again from the session that is running now.
+
 ## Posted
 
 | Date | Post file | Link |
@@ -29,6 +31,8 @@ Last updated: 11 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting
 |---|---|---|
 | (nothing scheduled) | | |
 
+Checked on 11 Dec after the handover: every LinkedIn task the old session made has fired and is switched off, the last one being the 11 Dec post. None is waiting. The workflow has no run on 9 Dec, so post-38 was not published.
+
 The user approved posts 26 and 30 on 30 Nov, with post-29 (posted Tue 1 Dec) and post-27 (posted Wed 2 Dec). They approved post-38 on 3 Dec, after the humanize pass, and asked for the public demo page to be updated so it matches the video.
 
 ## December plan
@@ -55,6 +59,8 @@ No posts on 25 December or 1 January.
 ## Open points
 
 - Late delivery of scheduled tasks: the Wed 9 Dec task (post-38) was queued on time but reached this session two days later, after the session's worker had restarted several times. A task that fires into this session only works while the session wakes up. Proposed to the user on 11 Dec: a second, backup task 30 minutes after each post that publishes only if no run for that file happened that day.
+
+- Scaffolding demo page, public copy: the change to Unit A to Unit H (7 Dec) is on the working branch only. `main` has the page as it was before, and the public demo link in post-40 is served from `main` as far as this record shows (the public site cannot be opened from the session). Merge the branch into `main` with a pull request, when the user asks for one, before post-40 goes out.
 
 - Post-40 (scaffolding, Fri 18 Dec): the figures come from the demo page's own data (20 days). Green field erected 8,125 m³ and dismantled 6,008 m³ with 817 scaffolder-days erecting and 605 dismantling; brown field erected 9,997 m³ and dismantled 3,386 m³ with 791 and 196. Erection divided by all scaffolder-days gives 5.7 and about 10 (10.1 on the split man-days, 10.0 on the daily headcount, so the post says "about 10"); erection divided by the erecting scaffolder-days gives 9.9 and 12.6. The split between erecting and dismantling is by volume share on mixed days, and the post says so. Lines the user should confirm: "the daily sheet usually gives a single number of scaffolders" and "that scaffold still has to be inspected".
 - Unit numbers on the public demos: on 7 Dec the user asked for "Unit A and B" on `demo-scaffolding.html`. The page now shows Unit A and Unit B (green field) and Unit C to Unit H (brown field) in its data, labels, layout pictures and activity text; totals are unchanged and the video (Overview tab only) still matches. Five other demo pages still carry the old unit numbers (steel structure, E&I, civil works, piping progress map, 4D progress model): asked the user on 7 Dec whether to mask them the same way. Do not write the old numbers in this file or in commit messages.
