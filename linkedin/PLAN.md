@@ -1,6 +1,6 @@
 # LinkedIn plan and status
 
-Last updated: 7 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
+Last updated: 11 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
 
 ## Posted
 
@@ -21,13 +21,13 @@ Last updated: 7 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting 
 | Wed 2 Dec | post-27 National Day | https://www.linkedin.com/feed/update/urn:li:share:7533787310652362752/ |
 | Fri 4 Dec | post-26 recovery schedule | https://www.linkedin.com/feed/update/urn:li:share:7534512240549593088/ |
 | Mon 7 Dec | post-30 How Big Things Get Done | https://www.linkedin.com/feed/update/urn:li:share:7535622019745374208/ |
+| Fri 11 Dec | post-39 cost overrun table | https://www.linkedin.com/feed/update/urn:li:share:7537048877116497920/ |
 
 ## Scheduled
 
 | Date and time (UAE) | Post file | Scheduled task |
 |---|---|---|
-| Wed 9 Dec, 12:30 | post-38 crane productivity (video) | trig_016Ysk8Ni88f9Y97DMtZ37tm |
-| Fri 11 Dec, 11:00 | post-39 cost overrun table (How Big Things Get Done, Appendix A) | trig_01CHiZxAhSonDfvR2VF7vnfZ |
+| (nothing scheduled) | | |
 
 The user approved posts 26 and 30 on 30 Nov, with post-29 (posted Tue 1 Dec) and post-27 (posted Wed 2 Dec). They approved post-38 on 3 Dec, after the humanize pass, and asked for the public demo page to be updated so it matches the video.
 
@@ -41,8 +41,8 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Wed 2 Dec, 11:00 | UAE National Day | post-27 | posted (text only) |
 | Fri 4 Dec, 11:00 | Recovery schedule: who pays for it? | post-26 | posted |
 | Mon 7 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | posted |
-| Wed 9 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | approved, scheduled. It replaced the poll: the user asked on 3 Dec for a portfolio piece that leaders and peers can use in their own work |
-| Fri 11 Dec, 11:00 | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | approved, scheduled. On 4 Dec the user asked to change the 11 Dec post and chose to move this one here from 18 Dec. Its text says "on Monday" for the 7 Dec book post, so fix that line if either date moves |
+| Wed 9 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | NOT POSTED on 9 Dec: the scheduled task fired on time but reached the session only on Fri 11 Dec, about 46 hours late, so nothing was published. It was not sent on 11 Dec because that slot belonged to post-39. Still approved; waiting for the user to pick a new date (proposed Mon 14 Dec, 12:30). It replaced the poll: the user asked on 3 Dec for a portfolio piece that leaders and peers can use in their own work |
+| Fri 11 Dec, 11:00 | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | posted. On 4 Dec the user asked to change the 11 Dec post and chose to move this one here from 18 Dec. Its text says "on Monday" for the 7 Dec book post, so fix that line if either date moves |
 | Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
 | Wed 16 Dec, 12:30 | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make |
 | Fri 18 Dec, 11:00 | Scaffolding: what went up and what came down (portfolio demo, video) | post-40 | ready, waiting for approval. The user asked for it on 4 Dec. Video `linkedin/assets/video/scaffolding-productivity.mp4` (44 s, Overview tab only), made with `linkedin/video-scripts/make_scaffolding_video.js` |
@@ -53,6 +53,8 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 No posts on 25 December or 1 January.
 
 ## Open points
+
+- Late delivery of scheduled tasks: the Wed 9 Dec task (post-38) was queued on time but reached this session two days later, after the session's worker had restarted several times. A task that fires into this session only works while the session wakes up. Proposed to the user on 11 Dec: a second, backup task 30 minutes after each post that publishes only if no run for that file happened that day.
 
 - Post-40 (scaffolding, Fri 18 Dec): the figures come from the demo page's own data (20 days). Green field erected 8,125 m³ and dismantled 6,008 m³ with 817 scaffolder-days erecting and 605 dismantling; brown field erected 9,997 m³ and dismantled 3,386 m³ with 791 and 196. Erection divided by all scaffolder-days gives 5.7 and about 10 (10.1 on the split man-days, 10.0 on the daily headcount, so the post says "about 10"); erection divided by the erecting scaffolder-days gives 9.9 and 12.6. The split between erecting and dismantling is by volume share on mixed days, and the post says so. Lines the user should confirm: "the daily sheet usually gives a single number of scaffolders" and "that scaffold still has to be inspected".
 - Unit numbers on the public demos: on 7 Dec the user asked for "Unit A and B" on `demo-scaffolding.html`. The page now shows Unit A and Unit B (green field) and Unit C to Unit H (brown field) in its data, labels, layout pictures and activity text; totals are unchanged and the video (Overview tab only) still matches. Five other demo pages still carry the old unit numbers (steel structure, E&I, civil works, piping progress map, 4D progress model): asked the user on 7 Dec whether to mask them the same way. Do not write the old numbers in this file or in commit messages.
