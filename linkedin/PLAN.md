@@ -1,6 +1,6 @@
 # LinkedIn plan and status
 
-Last updated: 11 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
+Last updated: 13 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
 
 Handover, 11 Dec 2026: the cloud session that ran this work was deleted by mistake that day. A new session took over on the same branch and starts from this file. Scheduled tasks fire into one session, so a task made by the old session cannot reach the new one; every post has to be scheduled again from the session that is running now.
 
@@ -47,7 +47,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Mon 7 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | posted |
 | Wed 9 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | NOT POSTED on 9 Dec: the scheduled task fired on time but reached the session only on Fri 11 Dec, about 46 hours late, so nothing was published. It was not sent on 11 Dec because that slot belonged to post-39. Still approved; waiting for the user to pick a new date (proposed Mon 14 Dec, 12:30). It replaced the poll: the user asked on 3 Dec for a portfolio piece that leaders and peers can use in their own work |
 | Fri 11 Dec, 11:00 | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | posted. On 4 Dec the user asked to change the 11 Dec post and chose to move this one here from 18 Dec. Its text says "on Monday" for the 7 Dec book post, so fix that line if either date moves |
-| Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | text |
+| Mon 14 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | ready, waiting for approval. On 13 Dec two lines were reworded in the humanize pass and the card was made (`linkedin/assets/week-2026-12-14/02-ifc-with-holds.png`, a sketch of one drawing stamped IFC with ten holds; no figures on it). "What I count instead" is written as the user's own practice and needs their check |
 | Wed 16 Dec, 12:30 | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make |
 | Fri 18 Dec, 11:00 | Scaffolding: what went up and what came down (portfolio demo, video) | post-40 | ready, waiting for approval. The user asked for it on 4 Dec. Video `linkedin/assets/video/scaffolding-productivity.mp4` (44 s, Overview tab only), made with `linkedin/video-scripts/make_scaffolding_video.js` |
 | Mon 21 Dec, 12:30 | Forecast with the rate you achieved | post-35 | text |
@@ -55,6 +55,8 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Tue 29 Dec, 12:30 | 2026: what I built and what I learned | post-37 | text |
 
 No posts on 25 December or 1 January.
+
+Shown to the user on 13 Dec, when they asked for next week's posts: post-38 on Mon 14 Dec 12:30 (it has no slot of its own and was already approved), post-32 on Wed 16 Dec 12:30 and post-40 on Fri 18 Dec 11:00, with post-33 moved to a later date because its video is not made. This is a proposal: the table above keeps the planned dates until the user answers, and nothing is scheduled.
 
 ## Open points
 
