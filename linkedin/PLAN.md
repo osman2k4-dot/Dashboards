@@ -27,13 +27,15 @@ Handover, 11 Dec 2026: the cloud session that ran this work was deleted by mista
 
 ## Scheduled
 
-| Date and time (UAE) | Post file | Scheduled task |
-|---|---|---|
-| Mon 14 Dec, 12:30 | post-38 crane productivity (video) | `trig_0186KGAnjzgdnSLxvmRAfHnj` |
-| Wed 16 Dec, 12:30 | post-32 IFC drawing with holds (card) | `trig_01QmuguGuwgL8ADCPgdpHViQ` |
-| Fri 18 Dec, 11:00 | post-40 scaffolding (video) | `trig_01KRgoGJwTYMwADQsfPoD2ZT` |
+| Date and time (UAE) | Post file | Scheduled task (main session) | Backup task (standby session) |
+|---|---|---|---|
+| Mon 14 Dec, 12:30 | post-38 crane productivity (video) | `trig_0186KGAnjzgdnSLxvmRAfHnj` | 13:00, `trig_012Pstsn66iup6j7ckemMtpZ` |
+| Wed 16 Dec, 12:30 | post-32 IFC drawing with holds (card) | `trig_01QmuguGuwgL8ADCPgdpHViQ` | 13:00, `trig_01S1od9MmFBjxw2yMwyUj28Q` |
+| Fri 18 Dec, 11:00 | post-40 scaffolding (video) | `trig_01KRgoGJwTYMwADQsfPoD2ZT` | 11:30, `trig_01JyVA55uK1f9TMzT1AQb1UU` |
 
 Scheduled on 13 Dec from the new session, after the user said "proceed for all posts". Each task fires into the session that made it and refuses to publish if it arrives on a later day than its date. A dry run for post-38 on 13 Dec (run 24) passed: the token is valid and the workflow can be started from this session.
+
+Backups, approved by the user on 13 Dec for these three posts: 30 minutes after each post a second task fires into a separate standby session, `session_01VJg2qCU6JkC3zup3kbUARQ`, titled "LinkedIn backup (keep, do not delete)". It has this repository attached and does nothing until a backup task arrives. The backup publishes the post only if today has no run for that post file, then tells the user and the main session. A main task that arrives within five minutes before or ten minutes after its backup time waits until that window has passed, so the two cannot publish together. The standby session passed its own dry run on 13 Dec (run 25). If the user deletes the standby session, the backups are gone: check that it still exists before relying on them. For posts after 18 Dec, ask the user whether they want backups again. How it is set up is in the skill's `references/posting-and-scheduling.md`.
 
 Checked on 11 Dec after the handover: every LinkedIn task the old session made has fired and is switched off, the last one being the 11 Dec post. None is waiting. The workflow has no run on 9 Dec, so post-38 was not published.
 
@@ -65,7 +67,7 @@ On 13 Dec the user asked for next week's posts. They were shown posts 38, 32 and
 
 ## Open points
 
-- Late delivery of scheduled tasks: the Wed 9 Dec task (post-38) was queued on time but reached this session two days later, after the session's worker had restarted several times. A task that fires into this session only works while the session wakes up. Proposed to the user on 11 Dec: a second, backup task 30 minutes after each post that publishes only if no run for that file happened that day. No answer yet, so the three tasks of 13 Dec have no backup.
+- Late delivery of scheduled tasks: the Wed 9 Dec task (post-38) was queued on time but reached this session two days later, after the session's worker had restarted several times. A task that fires into this session only works while the session wakes up. Proposed to the user on 11 Dec: a second, backup task 30 minutes after each post that publishes only if no run for that file happened that day. The user said yes on 13 Dec; the three posts of 14 to 18 Dec each have a backup in a standby session (see Scheduled). A task that starts a fresh session each time was tried first and cannot be used: such a session has no access to this repository.
 
 - Scaffolding demo page, public copy: the change to Unit A to Unit H (7 Dec) is on the working branch only. `main` has the page as it was before, and the public demo link in post-40 is served from `main` as far as this record shows (the public site cannot be opened from the session). On 13 Dec the user asked for the pull request: https://github.com/osman2k4-dot/Dashboards/pull/7 (working branch into `main`, checked in headless Chromium: no page errors, Unit A to Unit H shown, no numbered unit labels left). The user merges it in GitHub, as they did with the one before; it has to be merged before post-40 goes out on Fri 18 Dec. After the merge, bring `main` back into the working branch before the next commit.
 

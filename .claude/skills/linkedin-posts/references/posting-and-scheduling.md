@@ -55,6 +55,16 @@ For a video post add: "This post uploads a video, so the run can take a few minu
 
 To move a post, update the task (`update_trigger` with a new `run_once_at` and name); do not delete and recreate it. After scheduling, record the task and time in `linkedin/PLAN.md` and confirm the list of dates to the user.
 
+## Backup tasks
+
+On 9 December 2026 a scheduled task reached the session two days late and the post was missed. Since 13 December a post can have a backup, when the user wants one.
+
+- The backup lives in a **separate standby session** that has this repository attached. Its id and title are in `linkedin/PLAN.md`. Create one with `create_session` (`source_url` the repository, `source_revision` the working branch) if it no longer exists, and test it with a dry run before relying on it.
+- A task that starts a fresh session on each firing does not work: that session has no GitHub access to the repository and no way to attach it (tested 13 December).
+- The backup task is a one-off task with `persistent_session_id` set to the standby session, **30 minutes after the post**. Its prompt: stop if today is not the post's date; list today's runs and read their job logs; if any run shows this `POST_FILE` with `DRY_RUN: false`, do nothing and report; otherwise check once more after 45 seconds, trigger the workflow once, report the link, and tell the user (push notification) and the main session (`send_message`). It never retries and never edits files.
+- The main task gets one more step: if it arrives within five minutes before or ten minutes after the backup time, it waits until that window has passed before it lists the runs. Its first step already stops it from publishing a post that has a run today.
+- When either one reports, the main session records the link in `linkedin/PLAN.md`.
+
 ## When a scheduled task fires
 
 1. Read the notification (`ReadNotifications`).
