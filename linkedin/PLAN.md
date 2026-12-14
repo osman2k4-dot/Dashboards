@@ -1,6 +1,6 @@
 # LinkedIn plan and status
 
-Last updated: 13 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
+Last updated: 14 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
 
 Handover, 11 Dec 2026: the cloud session that ran this work was deleted by mistake that day. A new session took over on the same branch and starts from this file. Scheduled tasks fire into one session, so a task made by the old session cannot reach the new one; every post has to be scheduled again from the session that is running now.
 
@@ -24,12 +24,12 @@ Handover, 11 Dec 2026: the cloud session that ran this work was deleted by mista
 | Fri 4 Dec | post-26 recovery schedule | https://www.linkedin.com/feed/update/urn:li:share:7534512240549593088/ |
 | Mon 7 Dec | post-30 How Big Things Get Done | https://www.linkedin.com/feed/update/urn:li:share:7535622019745374208/ |
 | Fri 11 Dec | post-39 cost overrun table | https://www.linkedin.com/feed/update/urn:li:share:7537048877116497920/ |
+| Mon 14 Dec | post-38 crane productivity (video) | https://www.linkedin.com/feed/update/urn:li:ugcPost:7538158647571476480/ |
 
 ## Scheduled
 
 | Date and time (UAE) | Post file | Scheduled task (main session) | Backup task (standby session) |
 |---|---|---|---|
-| Mon 14 Dec, 12:30 | post-38 crane productivity (video) | `trig_0186KGAnjzgdnSLxvmRAfHnj` | 13:00, `trig_012Pstsn66iup6j7ckemMtpZ` |
 | Wed 16 Dec, 12:30 | post-32 IFC drawing with holds (card) | `trig_01QmuguGuwgL8ADCPgdpHViQ` | 13:00, `trig_01S1od9MmFBjxw2yMwyUj28Q` |
 | Fri 18 Dec, 11:00 | post-40 scaffolding (video) | `trig_01KRgoGJwTYMwADQsfPoD2ZT` | 11:30, `trig_01JyVA55uK1f9TMzT1AQb1UU` |
 
@@ -53,7 +53,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Mon 7 Dec, 12:30 | How Big Things Get Done: five lessons | post-30 | posted |
 | Wed 9 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | NOT POSTED on 9 Dec: the scheduled task fired on time but reached the old session only on Fri 11 Dec, about 46 hours late, so nothing was published. Moved to Mon 14 Dec, see below. It replaced the poll: the user asked on 3 Dec for a portfolio piece that leaders and peers can use in their own work |
 | Fri 11 Dec, 11:00 | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | posted. On 4 Dec the user asked to change the 11 Dec post and chose to move this one here from 18 Dec. Its text says "on Monday" for the 7 Dec book post, so fix that line if either date moves |
-| Mon 14 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | scheduled. Approved on 3 Dec; on 13 Dec the user agreed to this date |
+| Mon 14 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | posted at 12:30 by the main task, which arrived on time (run 26). Its backup task was left to fire at 13:00; it should find the run and do nothing |
 | Wed 16 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | scheduled. Moved here from Mon 14 Dec and approved on 13 Dec. Two lines were reworded in the humanize pass and the card was made that day (`linkedin/assets/week-2026-12-14/02-ifc-with-holds.png`, a sketch of one drawing stamped IFC with ten holds; no figures on it). The user read "What I count instead" and did not change it |
 | no date yet | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make. It lost its Wed 16 Dec slot to post-32 on 13 Dec and needs a new date from the user |
 | Fri 18 Dec, 11:00 | Scaffolding: what went up and what came down (portfolio demo, video) | post-40 | scheduled. Approved on 13 Dec after the user asked for two statements to be removed (see open points). The user asked for the post on 4 Dec. Video `linkedin/assets/video/scaffolding-productivity.mp4` (44 s, Overview tab only), made with `linkedin/video-scripts/make_scaffolding_video.js` |
