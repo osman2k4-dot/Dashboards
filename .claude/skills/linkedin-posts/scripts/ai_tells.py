@@ -129,7 +129,9 @@ def scan(text):
     if len(triples) >= 3:
         add("Lists of three (%d in one post)" % len(triples), "; ".join(triples[:4]))
 
-    last = body[-1] if body else ""
+    # A closing "Reference:" or "Source:" line is a footnote, not the ending.
+    closing = [l for l in body if not re.match(r"^(Reference|Source|Sources)\s*:", l)]
+    last = closing[-1] if closing else ""
     if last and not last.endswith("?"):
         add("Ends on a statement, not the question", last)
 
