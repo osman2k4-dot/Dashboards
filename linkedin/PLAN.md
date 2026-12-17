@@ -1,6 +1,6 @@
 # LinkedIn plan and status
 
-Last updated: 14 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
+Last updated: 17 Dec 2026. Working branch: `claude/kind-galileo-d2dwb7`. Posting times (UAE): Monday to Thursday 12:30, Friday 11:00.
 
 Handover, 11 Dec 2026: the cloud session that ran this work was deleted by mistake that day. A new session took over on the same branch and starts from this file. Scheduled tasks fire into one session, so a task made by the old session cannot reach the new one; every post has to be scheduled again from the session that is running now.
 
@@ -30,7 +30,6 @@ Handover, 11 Dec 2026: the cloud session that ran this work was deleted by mista
 
 | Date and time (UAE) | Post file | Scheduled task (main session) | Backup task (standby session) |
 |---|---|---|---|
-| Wed 16 Dec, 12:30 | post-32 IFC drawing with holds (card) | `trig_01QmuguGuwgL8ADCPgdpHViQ` | 13:00, `trig_01S1od9MmFBjxw2yMwyUj28Q` |
 | Fri 18 Dec, 11:00 | post-40 scaffolding (video) | `trig_01KRgoGJwTYMwADQsfPoD2ZT` | 11:30, `trig_01JyVA55uK1f9TMzT1AQb1UU` |
 
 Scheduled on 13 Dec from the new session, after the user said "proceed for all posts". Each task fires into the session that made it and refuses to publish if it arrives on a later day than its date. A dry run for post-38 on 13 Dec (run 24) passed: the token is valid and the workflow can be started from this session.
@@ -54,7 +53,7 @@ Status key: **ready** = text and card done, waiting for approval; **text** = tex
 | Wed 9 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | NOT POSTED on 9 Dec: the scheduled task fired on time but reached the old session only on Fri 11 Dec, about 46 hours late, so nothing was published. Moved to Mon 14 Dec, see below. It replaced the poll: the user asked on 3 Dec for a portfolio piece that leaders and peers can use in their own work |
 | Fri 11 Dec, 11:00 | Cost overrun by type of project: the table in Appendix A of How Big Things Get Done | post-39 | posted. On 4 Dec the user asked to change the 11 Dec post and chose to move this one here from 18 Dec. Its text says "on Monday" for the 7 Dec book post, so fix that line if either date moves |
 | Mon 14 Dec, 12:30 | Crane productivity: tons per crane-day (portfolio demo, video) | post-38 | posted at 12:30 by the main task, which arrived on time (run 26). Its backup task was left to fire at 13:00; it should find the run and do nothing |
-| Wed 16 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | scheduled. Moved here from Mon 14 Dec and approved on 13 Dec. Two lines were reworded in the humanize pass and the card was made that day (`linkedin/assets/week-2026-12-14/02-ifc-with-holds.png`, a sketch of one drawing stamped IFC with ten holds; no figures on it). The user read "What I count instead" and did not change it |
+| Wed 16 Dec, 12:30 | An IFC drawing with ten holds is not IFC | post-32 | NOT POSTED on 16 Dec. Both the main task (12:30) and its backup (13:00) fired on time but reached their sessions only on Thu 17 Dec at 06:13 UAE, about 17 hours late and at the same moment, so neither published (each refuses on a later day). The workflow has no run on 16 Dec. Still approved; waiting for the user to pick a new date. Moved here from Mon 14 Dec and approved on 13 Dec. Two lines were reworded in the humanize pass and the card was made that day (`linkedin/assets/week-2026-12-14/02-ifc-with-holds.png`, a sketch of one drawing stamped IFC with ten holds; no figures on it). The user read "What I count instead" and did not change it |
 | no date yet | 4D video 2: one test pack, from the list to 3D | post-33 (.txt) | text; video to make. It lost its Wed 16 Dec slot to post-32 on 13 Dec and needs a new date from the user |
 | Fri 18 Dec, 11:00 | Scaffolding: what went up and what came down (portfolio demo, video) | post-40 | scheduled. Approved on 13 Dec after the user asked for two statements to be removed (see open points). The user asked for the post on 4 Dec. Video `linkedin/assets/video/scaffolding-productivity.mp4` (44 s, Overview tab only), made with `linkedin/video-scripts/make_scaffolding_video.js` |
 | Mon 21 Dec, 12:30 | Forecast with the rate you achieved | post-35 | text |
@@ -67,7 +66,7 @@ On 13 Dec the user asked for next week's posts. They were shown posts 38, 32 and
 
 ## Open points
 
-- Late delivery of scheduled tasks: the Wed 9 Dec task (post-38) was queued on time but reached this session two days later, after the session's worker had restarted several times. A task that fires into this session only works while the session wakes up. Proposed to the user on 11 Dec: a second, backup task 30 minutes after each post that publishes only if no run for that file happened that day. The user said yes on 13 Dec; the three posts of 14 to 18 Dec each have a backup in a standby session (see Scheduled). A task that starts a fresh session each time was tried first and cannot be used: such a session has no access to this repository.
+- Late delivery of scheduled tasks: the Wed 9 Dec task (post-38) was queued on time but reached this session two days later, after the session's worker had restarted several times. A task that fires into this session only works while the session wakes up. Proposed to the user on 11 Dec: a second, backup task 30 minutes after each post that publishes only if no run for that file happened that day. The user said yes on 13 Dec; the three posts of 14 to 18 Dec each have a backup in a standby session (see Scheduled). A task that starts a fresh session each time was tried first and cannot be used: such a session has no access to this repository. On 16 Dec the backup did not help: the main task and the backup both reached their sessions 17 hours late, at the same moment, so a delay on the platform side hits both. A schedule that runs on GitHub itself (a `schedule:` trigger in a workflow on `main`) would not depend on any session; proposed to the user on 17 Dec.
 
 - Scaffolding demo page, public copy: the change to Unit A to Unit H (7 Dec) is on the working branch only. `main` has the page as it was before, and the public demo link in post-40 is served from `main` as far as this record shows (the public site cannot be opened from the session). On 13 Dec the user asked for the pull request: https://github.com/osman2k4-dot/Dashboards/pull/7 (working branch into `main`, checked in headless Chromium: no page errors, Unit A to Unit H shown, no numbered unit labels left). The user merges it in GitHub, as they did with the one before; it has to be merged before post-40 goes out on Fri 18 Dec. After the merge, bring `main` back into the working branch before the next commit.
 
